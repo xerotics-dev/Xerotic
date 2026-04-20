@@ -1,0 +1,2 @@
+# Xerotic
+personal ai assistant 
